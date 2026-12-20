@@ -142,7 +142,7 @@
     if (sc) { var s2 = document.createElement('script'); s2.textContent = sc.textContent + '\n;window.__DCComp = Component;'; document.head.appendChild(s2); if (window.__DCComp) Comp = window.__DCComp; }
     var comp = new Comp(props);
     var W = (prev && prev.width) || 1500, H = (prev && prev.height) || 1160;
-    var FULL = ['Sesion.dc.html'].indexOf(decodeURIComponent(location.pathname.split('/').pop() || '')) >= 0;
+    var FULL = (W === 1500 && H === 1160);   // todas las pantallas de la tablet Adituak
     if (FULL) document.body.classList.add('ah-full');
     var tab = FULL && (W === 1500 && H === 1160);   // tablet Adituak: se recorta al marco del iPad y se superpone a la barra
     var CW = tab ? 1434 : W, CH = tab ? 1092 : H, OX = tab ? 33 : 0, OY = tab ? 34 : 0;
