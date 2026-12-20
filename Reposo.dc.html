@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Reposo · pantalla grande</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Nunito',sans-serif;color:#1F2328}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(231,9,123,.45)}70%{box-shadow:0 0 0 26px rgba(231,9,123,0)}100%{box-shadow:0 0 0 0 rgba(231,9,123,0)}}
+@keyframes breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.015)}}
+@keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.7)}30%{opacity:1}100%{opacity:0;transform:translate(40px,-90px) scale(1.2)}}
+.pulse{animation:pulse 1.6s infinite}
+.breathe{animation:breathe 4s ease-in-out infinite;transform-origin:50% 100%}
+.z{position:absolute;font-weight:900;color:#E7097B;animation:zz 3.6s ease-out infinite}
+.emo{transition:transform .15s}
+@keyframes idle{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(0,-10px) rotate(-.6deg)}}
+.idle{animation:idle 3.6s ease-in-out infinite}
+@keyframes zzl{0%{opacity:0;transform:translate(0,0) scale(.7)}30%{opacity:1}100%{opacity:0;transform:translate(-40px,-90px) scale(1.2)}}
+.zl{animation-name:zzl}
+@keyframes dot{0%,20%{opacity:0}40%,100%{opacity:1}}
+.dots i{font-style:normal;opacity:0;animation:dot 1.8s infinite}
+.dots i:nth-child(2){animation-delay:.3s}.dots i:nth-child(3){animation-delay:.6s}
+.root > *:not(.waves){position:relative;z-index:1}
+</style>
+</helmet>
+<div class="root" style="position: relative; overflow: hidden; width: 1920px; height: 1080px; box-sizing: border-box; background: #FFFFFF; display: flex; flex-direction: column; align-items: center">
+  <svg class="waves" aria-hidden="true" width="1920" height="200" viewBox="0 0 1920 300" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: 0; z-index: 0">
+    <path d="M0 150 C 460 80, 920 230, 1380 150 S 1820 95, 1920 120 V300 H0 Z" fill="#5FA8AB"></path>
+    <path d="M0 200 C 500 140, 980 270, 1460 200 S 1840 160, 1920 175 V300 H0 Z" fill="#107E85"></path>
+  </svg>
+  
+  <img src="assets/3677c0763137e5246cc16cddf5703617.png" alt="Gaude" style="position: absolute; right: 40px; bottom: 16px; z-index: 2; height: 56px; width: 135px">
+  
+  
+
+  <div style="flex: 1; width: 100%; position: relative">
+    <div aria-label="Estado de la conexión" style="position: absolute; top: 44px; right: 56px; display: flex; gap: 16px">
+      <span style="display: flex; align-items: center; gap: 12px; padding: 12px 22px 12px 14px; border-radius: 99px; background: #E3F1F2; color: #0C5F64; font-size: 28px; font-weight: 800"><span style="width: 40px; height: 40px; border-radius: 50%; background: #107E85; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>Red</span>
+      <span style="display: flex; align-items: center; gap: 12px; padding: 12px 22px 12px 14px; border-radius: 99px; background: #E3F1F2; color: #0C5F64; font-size: 28px; font-weight: 800"><span style="width: 40px; height: 40px; border-radius: 50%; background: #107E85; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span>Ahootsa</span>
+    </div>
+
+    <div style="position: absolute; left: 327px; top: 65px; width: 570px; height: 877px">
+      <div style="position: absolute; left: 0; bottom: 0; width: 570px; height: 877px">
+        <img src="assets/7c7dcad91e74b0d572f8c05ef6ab979d.png" alt="Ahootsa descansando" style="display: block; width: 570px; height: auto">
+        <svg aria-hidden="true" width="570" height="877" viewBox="0 0 470 724" style="position: absolute; left: 0; top: 0">
+          <path d="M126 321 Q165 353 204 321" fill="none" stroke="#1F2328" stroke-width="12" stroke-linecap="round"></path>
+          <path d="M283 321 Q322 353 361 321" fill="none" stroke="#1F2328" stroke-width="12" stroke-linecap="round"></path>
+        </svg>
+        <img src="assets/ba5c63736507e61bb2bd70761faaf9a8.png" alt="Ahootsa" style="position: absolute; left: 162px; top: 607px; width: 303px; height: auto">
+      </div>
+      <span class="z zl" aria-hidden="true" style="left: 40px; top: 240px; font-size: 56px; animation-delay: 0s">z</span>
+      <span class="z zl" aria-hidden="true" style="left: -5px; top: 185px; font-size: 74px; animation-delay: 1.2s">z</span>
+      <span class="z zl" aria-hidden="true" style="left: -60px; top: 120px; font-size: 94px; animation-delay: 2.4s">z</span>
+    </div>
+
+    <div aria-hidden="true" class="idle" title="Punto pequeño" style="animation-delay: .5s; position: absolute; left: 921px; top: 454px; width: 28px; height: 28px; border-radius: 50%; background: #EE3F98"></div>
+    <div aria-hidden="true" class="idle" title="Punto mediano" style="animation-delay: .25s; position: absolute; left: 991px; top: 454px; width: 48px; height: 48px; border-radius: 50%; background: #EE3F98"></div>
+
+    <div class="idle" aria-label="Esperando sesión" style="position: absolute; left: 1039px; top: 294px; width: 600px; height: 420px">
+      <svg aria-hidden="true" width="600" height="420" viewBox="0 0 600 420" style="position: absolute; left: 0; top: 0; overflow: visible">
+        <g transform="translate(40 0)"><circle cx="150" cy="170" r="95" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="270" cy="120" r="110" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="400" cy="140" r="100" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="500" cy="200" r="85" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="430" cy="250" r="90" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="280" cy="265" r="100" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="150" cy="250" r="85" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="85" cy="205" r="70" fill="none" stroke="#EE3F98" stroke-width="10"></circle><circle cx="150" cy="170" r="95" fill="#EE3F98"></circle><circle cx="270" cy="120" r="110" fill="#EE3F98"></circle><circle cx="400" cy="140" r="100" fill="#EE3F98"></circle><circle cx="500" cy="200" r="85" fill="#EE3F98"></circle><circle cx="430" cy="250" r="90" fill="#EE3F98"></circle><circle cx="280" cy="265" r="100" fill="#EE3F98"></circle><circle cx="150" cy="250" r="85" fill="#EE3F98"></circle><circle cx="85" cy="205" r="70" fill="#EE3F98"></circle></g>
+        
+      </svg>
+      <span style="position: absolute; left: 101px; top: 148px; width: 470px; text-align: center; font-size: 52px; line-height: 1.15; font-weight: 900; color: #FFFFFF">Esperando<br>sesión<span class="dots"><i>.</i><i>.</i><i>.</i></span></span>
+    </div>
+  </div>
+  <div style="width: 100%; box-sizing: border-box; padding: 0 120px 210px; display: flex; align-items: center; justify-content: center; gap: 80px">
+    
+  <img src="assets/4ae083beb270b4269686968c6d325215.png" alt="Fundación BBK" style="position: absolute; left: 57px; z-index: 2; height: 26px; width: auto; top: 161px"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

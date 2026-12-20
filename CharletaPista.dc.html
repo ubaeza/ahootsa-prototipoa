@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Charleta · pista</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Nunito',sans-serif;color:#1F2328}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(231,9,123,.45)}70%{box-shadow:0 0 0 26px rgba(231,9,123,0)}100%{box-shadow:0 0 0 0 rgba(231,9,123,0)}}
+@keyframes breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.015)}}
+@keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.7)}30%{opacity:1}100%{opacity:0;transform:translate(40px,-90px) scale(1.2)}}
+.pulse{animation:pulse 1.6s infinite}
+.breathe{animation:breathe 4s ease-in-out infinite;transform-origin:50% 100%}
+.z{position:absolute;font-weight:900;color:#E7097B;animation:zz 3.6s ease-out infinite}
+.emo{transition:transform .15s}
+.root > *:not(.waves){position:relative;z-index:1}
+</style>
+</helmet>
+<div class="root" style="position: relative; overflow: hidden; width: 1920px; height: 1080px; box-sizing: border-box; background: #FFFFFF; display: flex; flex-direction: column">
+  <svg class="waves" aria-hidden="true" width="1920" height="300" viewBox="0 0 1920 300" style="position: absolute; left: 0; bottom: 0; z-index: 0">
+    <path d="M0 200 C 180 200, 280 130, 520 130 S 860 232, 960 228 S 1150 130, 1400 130 S 1760 190, 1920 165 V300 H0 Z" fill="#5FA8AB"></path>
+    <path d="M0 245 C 190 245, 300 178, 520 178 S 850 266, 960 260 S 1160 178, 1400 178 S 1750 228, 1920 205 V300 H0 Z" fill="#107E85"></path>
+  </svg>
+  <img src="assets/4ae083beb270b4269686968c6d325215.png" alt="Fundación BBK" style="position: absolute; left: 57px; bottom: 23px; z-index: 2; height: 26px; width: auto">
+  <img src="assets/3677c0763137e5246cc16cddf5703617.png" alt="Gaude" style="position: absolute; right: 40px; bottom: 16px; z-index: 2; height: 56px; width: 135px">
+
+  <div style="height: 220px; box-sizing: border-box; padding: 30px 60px; display: flex; align-items: center; justify-content: space-between; position: relative">
+    <svg aria-hidden="true" width="1920" height="40" viewBox="0 0 1920 40" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -20px; pointer-events: none"><path d="M0 22 C 200 22, 300 8, 520 8 S 840 32, 960 32 S 1150 8, 1400 8 S 1760 26, 1920 18" fill="none" stroke="#E4E7EA" stroke-width="4" stroke-linecap="round"></path></svg>
+    <div style="display: flex; align-items: center; gap: 34px; height: 160px">
+      <img src="assets/3d1bd59b96b6e4fef25e0646ed51aed3.png" alt="Ahootsa" style="height: 270px; width: 182px; align-self: flex-start; margin-top: -8px; position: relative; z-index: 2">
+      <div style="position: relative; width: 360px; height: 130px; box-sizing: border-box; padding-bottom: 36px; display: flex; align-items: center; justify-content: center; gap: 12px; color: #FFFFFF; margin-left: 4px; margin-top: 30px">
+        <svg aria-hidden="true" width="360" height="130" viewBox="0 0 360 130" style="position: absolute; left: 0; top: 0; z-index: -1"><path d="M58 9 C 140 2, 262 3, 320 9 C 356 13, 358 80, 322 86 C 250 94, 140 93, 96 89 L 34 124 L 66 87 C 20 83, 16 14, 58 9 Z" fill="#EE3F98"></path></svg>
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 4-3 4-3 8a3 3 0 0 1-6 0"></path><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0"></path></svg>
+        <span style="font-size: 30px; font-weight: 800">escuchando</span>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 24px">
+      <span style="font-size: 64px; font-weight: 900; line-height: 1">Iker</span>
+      <img src="assets/fb0eea38a3f51d516d4a99cb6a91470a.webp" alt="Iker" style="width: 160px; height: 160px; box-sizing: border-box; border-radius: 50%; object-fit: cover; border: 6px solid #107E85">
+    </div>
+  </div>
+
+  <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 80px">
+    <button type="button" style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 30px 46px 36px; border: none; background: transparent; position: relative; z-index: 0; font-family: inherit; cursor: pointer">
+      <svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 330 350" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; z-index: -1; overflow: visible"><path d="M44 8 C 120 4, 220 6, 288 10 C 318 12, 324 36, 322 70 C 318 150, 326 240, 320 300 C 318 332, 296 342, 264 340 C 190 344, 120 338, 58 342 C 24 344, 8 326, 10 290 C 12 210, 6 130, 10 56 C 12 24, 22 10, 44 8 Z" fill="#FFFFFF" stroke="#1F2328" stroke-width="6" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path></svg>
+      <span style="font-size: 46px; font-weight: 800; color: #1F2328">tortilla</span>
+      <svg role="img" aria-label="Pictograma de tortilla" width="300" height="260" viewBox="0 0 200 170">
+        <ellipse cx="100" cy="120" rx="90" ry="34" fill="#FFFFFF" stroke="#1F2328" stroke-width="5"></ellipse>
+        <path d="M30 112 Q30 70 100 66 Q170 70 170 112 Q170 132 100 134 Q30 132 30 112z" fill="#F6C343" stroke="#1F2328" stroke-width="5"></path>
+        <path d="M100 68 L100 133 L162 100z" fill="#FBE29A" stroke="#1F2328" stroke-width="4" stroke-linejoin="round"></path>
+        <circle cx="62" cy="100" r="5" fill="#C98A1A"></circle><circle cx="80" cy="88" r="4" fill="#C98A1A"></circle><circle cx="58" cy="118" r="4" fill="#C98A1A"></circle>
+      </svg>
+    </button>
+    <button type="button" style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 30px 46px 36px; border: none; background: transparent; position: relative; z-index: 0; font-family: inherit; cursor: pointer">
+      <svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 330 350" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; z-index: -1; overflow: visible"><path d="M40 12 C 110 6, 230 10, 292 6 C 320 6, 324 30, 320 62 C 316 140, 324 230, 322 296 C 322 330, 302 340, 270 342 C 200 338, 110 344, 54 340 C 22 338, 10 322, 12 288 C 14 200, 8 120, 12 52 C 14 22, 24 12, 40 12 Z" fill="#FFFFFF" stroke="#1F2328" stroke-width="6" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path></svg>
+      <span style="font-size: 46px; font-weight: 800; color: #1F2328">pescado</span>
+      <svg role="img" aria-label="Pictograma de pescado" width="300" height="260" viewBox="0 0 200 170">
+        <ellipse cx="100" cy="128" rx="90" ry="32" fill="#FFFFFF" stroke="#1F2328" stroke-width="5"></ellipse>
+        <path d="M30 96 Q78 50 134 96 Q78 142 30 96z" fill="#8EC5E8" stroke="#1F2328" stroke-width="5" stroke-linejoin="round"></path>
+        <path d="M134 96 L176 70 L170 96 L176 122z" fill="#8EC5E8" stroke="#1F2328" stroke-width="5" stroke-linejoin="round"></path>
+        <circle cx="56" cy="90" r="6" fill="#1F2328"></circle>
+        <path d="M82 80 Q92 96 82 112" fill="none" stroke="#1F2328" stroke-width="4" stroke-linecap="round"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div aria-hidden="true" style="height: 270px"></div>
+  <button type="button" aria-label="No quiero, parar" style="position: absolute; left: 300px; bottom: 44px; z-index: 3; width: 440px; height: 220px; box-sizing: border-box; border: none; padding: 0; background: transparent; font-family: 'Nunito', sans-serif; display: flex; align-items: center; justify-content: center; gap: 26px; cursor: pointer">
+    <svg aria-hidden="true" width="440" height="220" viewBox="0 0 440 220" style="position: absolute; left: 0; top: 0; z-index: -1; overflow: visible; filter: drop-shadow(0 14px 14px rgba(12,60,64,.20))"><path d="M50 10 C 150 4, 300 8, 392 12 C 424 14, 432 40, 430 70 C 428 110, 434 150, 428 178 C 424 206, 400 212, 370 210 C 270 214, 160 208, 62 212 C 26 214, 10 196, 12 160 C 14 120, 8 80, 12 48 C 14 22, 28 12, 50 10 Z" fill="#FFFFFF" stroke="#EE3F98" stroke-width="8" stroke-linejoin="round"></path></svg>
+    <svg aria-hidden="true" width="116" height="116" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="#D32F2F"></circle><rect x="6" y="10.5" width="12" height="3" rx="1" fill="#FFFFFF"></rect></svg><span style="font-size: 50px; font-weight: 900; color: #1F2328">no quiero</span>
+  </button>
+  <button type="button" aria-label="Otra vez" style="position: absolute; left: 1180px; bottom: 44px; z-index: 3; width: 440px; height: 220px; box-sizing: border-box; border: none; padding: 0; background: transparent; font-family: 'Nunito', sans-serif; display: flex; align-items: center; justify-content: center; gap: 26px; cursor: pointer">
+    <svg aria-hidden="true" width="440" height="220" viewBox="0 0 440 220" style="position: absolute; left: 0; top: 0; z-index: -1; overflow: visible; filter: drop-shadow(0 14px 14px rgba(12,60,64,.20))"><path d="M46 14 C 140 8, 290 12, 396 8 C 426 8, 432 34, 428 64 C 424 104, 432 146, 430 172 C 428 202, 408 210, 380 212 C 280 208, 170 214, 58 208 C 28 206, 12 190, 14 158 C 16 118, 10 84, 14 50 C 16 24, 26 14, 46 14 Z" fill="#FFFFFF" stroke="#107E85" stroke-width="8" stroke-linejoin="round"></path></svg>
+    <svg aria-hidden="true" width="116" height="116" viewBox="0 0 24 24" fill="none" stroke="#107E85" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"></path><path d="M20 4v5h-5"></path></svg><span style="font-size: 50px; font-weight: 900; color: #1F2328">otra vez</span>
+  </button>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

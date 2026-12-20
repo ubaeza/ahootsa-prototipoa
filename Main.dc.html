@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ahootsa Adituak · Login</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#107E85}a:hover{color:#0B5C61}
+input::placeholder{color:#8A9095}
+input:focus{outline:3px solid rgba(16,126,133,.35);outline-offset:1px;border-color:#107E85}
+</style>
+</helmet>
+<div style="width: 1500px; height: 1160px; box-sizing: border-box; background: #EEF0F2; display: flex; align-items: center; justify-content: center">
+<div style="position: relative; width: 1434px; height: 1092px; box-sizing: border-box; padding: 34px; border-radius: 60px; background: #FFFFFF; box-shadow: inset 0 0 0 2px #E3E6E9, 0 0 0 1px #D9DDE1, 0 30px 70px rgba(23,25,28,.16)">
+<span aria-hidden="true" style="position: absolute; top: 14px; left: 50%; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: #CDD2D7"></span>
+<div style="width: 1366px; height: 1024px; border-radius: 22px; overflow-x: hidden; overflow-y: auto; background: #FFFFFF; box-shadow: 0 0 0 1.5px #E1E4E8">
+<div style="min-height: 100%; display: flex; flex-wrap: wrap; font-family: 'Nunito', system-ui, sans-serif; color: #24292E; background: #FFFFFF">
+
+  <!-- Columna formulario -->
+  <div style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; padding: 48px 72px; display: flex; flex-direction: column; gap: 40px">
+    <div style="flex: 1; display: flex; align-items: center">
+      <form style="width: 100%; max-width: 420px; display: flex; flex-direction: column; gap: 24px">
+        <div style="display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 20px">
+          <img src="assets/6d77e0e48f6d34f61e39df945fafd1f9.png" alt="Ahootsa" style="width: 360px; max-width: 100%; height: auto">
+          <div style="align-self: flex-end; margin-top: -10px; margin-right: 8px; display: flex; flex-direction: column; align-items: center; transform: rotate(-4deg)">
+            <span style="font-family: 'Caveat', cursive; font-size: 56px; font-weight: 700; line-height: 1; color: #3A3F44">Adituak</span>
+            <svg width="190" height="20" viewBox="0 0 190 20" fill="none" aria-hidden="true" style="margin-top: -4px"><path d="M4 13 C 46 5, 112 2, 186 7" stroke="#E7097B" stroke-width="5" stroke-linecap="round"></path><path d="M40 17 C 84 12, 128 11, 168 13" stroke="#E7097B" stroke-width="3" stroke-linecap="round" opacity=".55"></path></svg>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <h1 style="margin: 0; font-size: 34px; line-height: 1.1; font-weight: 900; color: {{titleColor}}">Kaixo!</h1>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4A5157">Entra con tus credenciales de profesional de Gaude:</p>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <label for="user" style="font-size: 15px; font-weight: 700">Email</label>
+          <input id="user" type="email" value="agarcia@gaude.es" placeholder="Tu email" autocomplete="email" style="height: 52px; box-sizing: border-box; padding: 0 16px; border: 1.5px solid #D5D9DD; border-radius: 12px; font-family: inherit; font-size: 16px; color: #24292E; background: #FFFFFF">
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <label for="pass" style="font-size: 15px; font-weight: 700">Contraseña</label>
+          <div style="position: relative">
+            <input id="pass" type="{{passType}}" placeholder="Tu contraseña" autocomplete="current-password" style="width: 100%; height: 52px; box-sizing: border-box; padding: 0 56px 0 16px; border: 1.5px solid #D5D9DD; border-radius: 12px; font-family: inherit; font-size: 16px; color: #24292E; background: #FFFFFF">
+            <button type="button" onClick="{{togglePass}}" aria-label="{{passLabel}}" style="position: absolute; right: 4px; top: 4px; width: 44px; height: 44px; border: 0; background: transparent; border-radius: 10px; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #4A5157">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+            </button>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+          <label style="display: flex; align-items: center; gap: 10px; font-size: 15px; cursor: pointer; min-height: 44px">
+            <input type="checkbox" style="width: 20px; height: 20px; accent-color: #107E85; margin: 0">
+            Recordarme en este dispositivo
+          </label>
+          <a href="#" style="font-size: 15px; font-weight: 700; text-decoration: none">He olvidado mi contraseña</a>
+        </div>
+
+        <a href="Inicio.dc.html" style="height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 14px; background: #E7097B; color: #FFFFFF; font-family: inherit; font-size: 19px; font-weight: 800; text-decoration: none; box-shadow: 0 6px 16px rgba(231,9,123,.22)">Entrar</a>
+
+
+      </form>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: #5F666C">
+      <span>Asociación Gaude · Centro San Luis</span>
+      <span>Prototipo v0.1</span>
+    </div>
+  </div>
+
+  <!-- Columna visual -->
+  <div style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: 48px; background: #F6F7F8; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px">
+    <div style="position: relative; width: 420px; max-width: 100%; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center">
+      <div style="position: absolute; inset: 8%; border-radius: 50%; background: #FCE4F0"></div>
+      <div style="position: absolute; right: 6%; top: 10%; width: 64px; height: 64px; border-radius: 50%; background: #D7ECED"></div>
+      <div style="position: relative; height: 82%; aspect-ratio: 600 / 924">
+        <img src="assets/e76882029a82aeedbd107c7e059cc7cc.png" alt="Robot Reachy Mini" style="display: block; width: 100%; height: 100%">
+      </div>
+    </div>
+    <div style="max-width: 420px; text-align: center; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 900; color: #24292E">Cada paso cuenta</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #4A5157">Sigue el progreso de cada Lagun, revisa sesiones pasadas y observa en directo cuando lo necesites.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"titleColor":{"editor":"color","default":"#E7097B","options":["#E7097B","#107E85","#24292E"]},"$preview":{"width":1500,"height":1160}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { show: false }; }
+  renderVals() {
+    const show = this.state.show;
+    return {
+      titleColor: this.props.titleColor ?? '#E7097B',
+      passType: show ? 'text' : 'password',
+      passLabel: show ? 'Ocultar contraseña' : 'Mostrar contraseña',
+      togglePass: () => this.setState({ show: !show })
+    };
+  }
+}
+</script>
+</body>
+</html>

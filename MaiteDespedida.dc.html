@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Maite · Despedida · pantalla grande</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Nunito',sans-serif;color:#1F2328}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(231,9,123,.45)}70%{box-shadow:0 0 0 26px rgba(231,9,123,0)}100%{box-shadow:0 0 0 0 rgba(231,9,123,0)}}
+@keyframes breathe{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.015)}}
+@keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.7)}30%{opacity:1}100%{opacity:0;transform:translate(40px,-90px) scale(1.2)}}
+.pulse{animation:pulse 1.6s infinite}
+.breathe{animation:breathe 4s ease-in-out infinite;transform-origin:50% 100%}
+.z{position:absolute;font-weight:900;color:#E7097B;animation:zz 3.6s ease-out infinite}
+.emo{transition:transform .15s}
+@keyframes pop{0%{transform:scale(.6);opacity:0}60%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+@keyframes tw{0%,100%{transform:scale(.4) rotate(0);opacity:.2}50%{transform:scale(1) rotate(45deg);opacity:1}}
+.pop{animation:pop .6s ease-out both}
+@keyframes hand{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(18deg)}}
+.hand{animation:hand 1s ease-in-out infinite;transform-origin:30% 90%}
+.spark{position:absolute;background:#E7097B;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:tw 1.4s ease-in-out infinite}
+.root > *:not(.waves){position:relative;z-index:1}
+@keyframes conf{0%{transform:translateY(-60px) rotate(0);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translateY(760px) rotate(540deg);opacity:0}}
+.conf{position:absolute;top:200px;animation:conf linear infinite}
+@keyframes popin{0%{transform:scale(.7);opacity:0}60%{transform:scale(1.06);opacity:1}100%{transform:scale(1)}}
+.popin{animation:popin .7s ease-out both}
+</style>
+</helmet>
+<div class="root" style="position: relative; overflow: hidden; width: 1920px; height: 1080px; box-sizing: border-box; background: #FFFFFF; display: flex; flex-direction: column">
+  <svg class="waves" aria-hidden="true" width="1920" height="300" viewBox="0 0 1920 300" style="position: absolute; left: 0; bottom: 0; z-index: 0">
+    <path d="M0 200 C 180 200, 280 130, 520 130 S 860 232, 960 228 S 1150 130, 1400 130 S 1760 190, 1920 165 V300 H0 Z" fill="#5FA8AB"></path>
+    <path d="M0 245 C 190 245, 300 178, 520 178 S 850 266, 960 260 S 1160 178, 1400 178 S 1750 228, 1920 205 V300 H0 Z" fill="#107E85"></path>
+  </svg>
+  <img src="assets/4ae083beb270b4269686968c6d325215.png" alt="Fundación BBK" style="position: absolute; left: 57px; bottom: 23px; z-index: 2; height: 26px; width: auto">
+  <img src="assets/3677c0763137e5246cc16cddf5703617.png" alt="Gaude" style="position: absolute; right: 40px; bottom: 16px; z-index: 2; height: 56px; width: 135px">
+
+  <div style="height: 220px; box-sizing: border-box; padding: 30px 60px; display: flex; align-items: center; justify-content: space-between; position: relative">
+    <svg aria-hidden="true" width="1920" height="40" viewBox="0 0 1920 40" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -20px; pointer-events: none"><path d="M0 22 C 200 22, 300 8, 520 8 S 840 32, 960 32 S 1150 8, 1400 8 S 1760 26, 1920 18" fill="none" stroke="#E4E7EA" stroke-width="4" stroke-linecap="round"></path></svg>
+    <div style="display: flex; align-items: center; gap: 34px; height: 160px">
+      <img src="assets/3d1bd59b96b6e4fef25e0646ed51aed3.png" alt="Ahootsa" style="height: 270px; width: 182px; align-self: flex-start; margin-top: -8px; position: relative; z-index: 2">
+      <div style="position: relative; width: 360px; height: 130px; box-sizing: border-box; padding-bottom: 36px; display: flex; align-items: center; justify-content: center; gap: 12px; color: #FFFFFF; margin-left: 4px; margin-top: 30px">
+        <svg aria-hidden="true" width="360" height="130" viewBox="0 0 360 130" style="position: absolute; left: 0; top: 0; z-index: -1"><path d="M58 9 C 140 2, 262 3, 320 9 C 356 13, 358 80, 322 86 C 250 94, 140 93, 96 89 L 34 124 L 66 87 C 20 83, 16 14, 58 9 Z" fill="#107E85"></path></svg>
+        <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="#FFFFFF"></path><path d="M16.5 8.5a5 5 0 0 1 0 7"></path></svg>
+        <span style="font-size: 30px; font-weight: 800">hablando</span>
+      </div>
+    </div>
+    <div style="display: flex; align-items: center; gap: 24px">
+      <span style="font-size: 64px; font-weight: 900; line-height: 1">Maite</span>
+      <img src="assets/f535f7520c998c03482999a017cc6dc3.jpg" alt="Maite" style="width: 160px; height: 160px; box-sizing: border-box; border-radius: 50%; object-fit: cover; border: 6px solid #107E85">
+    </div>
+  </div>
+
+  <div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; pointer-events: none; z-index: 1; overflow: hidden">
+    <span class="conf" style="left: 323px; width: 18px; height: 18px; border-radius: 50%; background: #EE3F98; animation-duration: 4.7s; animation-delay: -3.2s"></span>
+    <span class="conf" style="left: 408px; width: 22px; height: 22px; border-radius: 3px; background: #107E85; animation-duration: 4.6s; animation-delay: -2.6s"></span>
+    <span class="conf" style="left: 223px; width: 14px; height: 14px; border-radius: 3px; background: #FFD54F; animation-duration: 6.2s; animation-delay: -0.4s"></span>
+    <span class="conf" style="left: 1238px; width: 14px; height: 14px; border-radius: 50%; background: #5FA8AB; animation-duration: 6.4s; animation-delay: -3.5s"></span>
+    <span class="conf" style="left: 206px; width: 22px; height: 11px; border-radius: 3px; background: #F7B3D5; animation-duration: 4.6s; animation-delay: -1.3s"></span>
+    <span class="conf" style="left: 1220px; width: 14px; height: 7px; border-radius: 3px; background: #EE3F98; animation-duration: 5.8s; animation-delay: -3.2s"></span>
+    <span class="conf" style="left: 1249px; width: 18px; height: 18px; border-radius: 50%; background: #107E85; animation-duration: 4.8s; animation-delay: -3.4s"></span>
+    <span class="conf" style="left: 464px; width: 18px; height: 18px; border-radius: 3px; background: #FFD54F; animation-duration: 6.1s; animation-delay: -0.4s"></span>
+    <span class="conf" style="left: 202px; width: 22px; height: 22px; border-radius: 3px; background: #5FA8AB; animation-duration: 6.0s; animation-delay: -3.2s"></span>
+    <span class="conf" style="left: 1671px; width: 18px; height: 9px; border-radius: 50%; background: #F7B3D5; animation-duration: 6.3s; animation-delay: -2.7s"></span>
+    <span class="conf" style="left: 693px; width: 14px; height: 14px; border-radius: 3px; background: #EE3F98; animation-duration: 6.6s; animation-delay: -1.5s"></span>
+    <span class="conf" style="left: 1256px; width: 18px; height: 9px; border-radius: 3px; background: #107E85; animation-duration: 7.1s; animation-delay: -4.4s"></span>
+    <span class="conf" style="left: 669px; width: 22px; height: 22px; border-radius: 50%; background: #FFD54F; animation-duration: 4.9s; animation-delay: -2.5s"></span>
+    <span class="conf" style="left: 1630px; width: 18px; height: 18px; border-radius: 3px; background: #5FA8AB; animation-duration: 7.3s; animation-delay: -2.5s"></span>
+    <span class="conf" style="left: 1448px; width: 14px; height: 7px; border-radius: 3px; background: #F7B3D5; animation-duration: 5.5s; animation-delay: -2.1s"></span>
+    <span class="conf" style="left: 1517px; width: 14px; height: 14px; border-radius: 50%; background: #EE3F98; animation-duration: 7.3s; animation-delay: -2.8s"></span>
+    <span class="conf" style="left: 1440px; width: 14px; height: 14px; border-radius: 3px; background: #107E85; animation-duration: 6.7s; animation-delay: -1.9s"></span>
+    <span class="conf" style="left: 1263px; width: 22px; height: 11px; border-radius: 3px; background: #FFD54F; animation-duration: 5.4s; animation-delay: -2.3s"></span>
+    <span class="conf" style="left: 1449px; width: 18px; height: 18px; border-radius: 50%; background: #5FA8AB; animation-duration: 7.3s; animation-delay: -2.1s"></span>
+    <span class="conf" style="left: 1331px; width: 14px; height: 7px; border-radius: 3px; background: #F7B3D5; animation-duration: 4.7s; animation-delay: -4.6s"></span>
+    <span class="conf" style="left: 344px; width: 22px; height: 22px; border-radius: 3px; background: #EE3F98; animation-duration: 5.7s; animation-delay: -5.5s"></span>
+    <span class="conf" style="left: 676px; width: 14px; height: 7px; border-radius: 50%; background: #107E85; animation-duration: 5.7s; animation-delay: -1.7s"></span>
+    <span class="conf" style="left: 360px; width: 18px; height: 9px; border-radius: 3px; background: #FFD54F; animation-duration: 6.6s; animation-delay: -5.9s"></span>
+    <span class="conf" style="left: 1478px; width: 18px; height: 18px; border-radius: 3px; background: #5FA8AB; animation-duration: 5.0s; animation-delay: -1.1s"></span>
+    <span class="conf" style="left: 555px; width: 22px; height: 22px; border-radius: 50%; background: #F7B3D5; animation-duration: 4.5s; animation-delay: -5.0s"></span>
+    <span class="conf" style="left: 453px; width: 18px; height: 9px; border-radius: 3px; background: #EE3F98; animation-duration: 4.5s; animation-delay: -2.5s"></span>
+  </div>
+  <div style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 110px; padding-bottom: 230px">
+    <div class="popin" style="display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 30px 46px 40px; border: none; background: transparent; position: relative; z-index: 0">
+      <svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 330 350" preserveAspectRatio="none" style="position: absolute; left: 0; top: 0; z-index: -1; overflow: visible"><path d="M44 8 C 120 4, 220 6, 288 10 C 318 12, 324 36, 322 70 C 318 150, 326 240, 320 300 C 318 332, 296 342, 264 340 C 190 344, 120 338, 58 342 C 24 344, 8 326, 10 290 C 12 210, 6 130, 10 56 C 12 24, 22 10, 44 8 Z" fill="#FFFFFF" stroke="#1F2328" stroke-width="6" stroke-linejoin="round" vector-effect="non-scaling-stroke"></path></svg>
+      <span style="font-size: 52px; font-weight: 800">agur</span>
+      <img src="assets/7847bbfd24b112025eae954b9c457979.png" alt="Pictograma de adiós" style="width: 380px; height: 399px; object-fit: contain">
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

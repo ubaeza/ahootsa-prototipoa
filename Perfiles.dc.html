@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ahootsa Adituak · Ventana de perfiles</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&amp;family=Caveat:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#107E85}a:hover{color:#0B5C61}
+input::placeholder{color:#8A9095}
+input:focus{outline:3px solid rgba(16,126,133,.35);outline-offset:1px;border-color:#107E85}
+.card:hover{border-color:#107E85;box-shadow:0 8px 24px rgba(36,41,46,.08)}
+.nav:hover{background:#F2F4F5}
+.info:hover{background:#107E85;color:#FFFFFF}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}70%{box-shadow:0 0 0 8px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+</style>
+</helmet>
+<div style="width: 1500px; height: 1160px; box-sizing: border-box; background: #EEF0F2; display: flex; align-items: center; justify-content: center">
+<div style="position: relative; width: 1434px; height: 1092px; box-sizing: border-box; padding: 34px; border-radius: 60px; background: #FFFFFF; box-shadow: inset 0 0 0 2px #E3E6E9, 0 0 0 1px #D9DDE1, 0 30px 70px rgba(23,25,28,.16)">
+<span aria-hidden="true" style="position: absolute; top: 14px; left: 50%; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: #CDD2D7"></span>
+<div style="position: relative; width: 1366px; height: 1024px; border-radius: 22px; overflow: hidden; background: #FFFFFF; box-shadow: 0 0 0 1.5px #E1E4E8">
+  <div aria-hidden="true" style="position: absolute; inset: 0; display: flex; font-family: 'Nunito', system-ui, sans-serif">
+    <div style="width: 280px; border-right: 1px solid #E6E9EB; padding: 32px 28px; box-sizing: border-box"><img src="assets/6d77e0e48f6d34f61e39df945fafd1f9.png" alt="" style="width: 176px; height: auto"></div>
+    <div style="flex: 1; padding: 40px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+      <div style="height: 60px; border-bottom: 1px solid #E6E9EB"></div>
+      <div style="font-size: 40px; font-weight: 900; color: #E7097B">Lagunak</div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px">
+        <div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div><div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div><div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div>
+        <div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div><div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div><div style="height: 170px; border: 1.5px solid #E6E9EB; border-radius: 18px"></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="position: absolute; inset: 0; z-index: 10; background: rgba(23,25,28,.45); display: flex; align-items: center; justify-content: center; font-family: 'Nunito', system-ui, sans-serif; color: #24292E">
+    <div role="dialog" aria-modal="true" aria-labelledby="perfiles-titulo" style="width: 880px; box-sizing: border-box; padding: 36px 40px 32px; border-radius: 26px; background: #FFFFFF; box-shadow: 0 30px 80px rgba(0,0,0,.25); display: flex; flex-direction: column; gap: 22px">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h2 id="perfiles-titulo" style="margin: 0; font-size: 30px; font-weight: 900; color: #E7097B">Perfiles Lagun</h2>
+          <p style="margin: 0; font-size: 16px; line-height: 1.45; color: #4A5157">Cada perfil describe cómo conversa hoy con Ahootsa. No es un nivel: una persona puede cambiar de perfil cuando haga falta.</p>
+        </div>
+        <button type="button" onClick="{{noop}}" aria-label="Cerrar" style="flex-shrink: 0; width: 44px; height: 44px; border: 0; border-radius: 12px; background: #F2F4F5; color: #24292E; display: flex; align-items: center; justify-content: center; cursor: pointer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; gap: 18px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; background: #F6F7F8">
+          <div aria-hidden="true" style="width: 64px; height: 64px; flex-shrink: 0; border-radius: 50%; background: #C6E8FC; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" fill="#F5B800"></path></svg></div>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 19px; font-weight: 900">Izarra <span style="font-weight: 700; color: rgb(95, 102, 108)">· estrella</span></span>
+            <span style="font-size: 14px; font-weight: 800; color: rgb(16, 126, 133)">Sin comunicación funcional con desconocidos, ni verbal ni con pictogramas</span>
+            <span style="font-size: 15px; line-height: 1.45">Las estrellas siguen en el cielo durante el día, aunque no las distingamos. Con estas personas pasa lo mismo: la comunicación existe, pero quien no las conoce no la percibe. Hay que mirar con calma y con la luz adecuada.</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 18px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; background: #F6F7F8">
+          <div aria-hidden="true" style="width: 64px; height: 64px; flex-shrink: 0; border-radius: 50%; background: #FFE9D2; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24"><g fill="none" stroke-linecap="round"><path d="M12 7.5l1.4 3.1 3.1 1.4-3.1 1.4L12 16.5l-1.4-3.1L7.5 12l3.1-1.4z" fill="#F57C00" stroke="#F57C00" stroke-width="1" stroke-linejoin="round"></path><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="#FB8C00" stroke-width="1.8"></path></g></svg></div>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 19px; font-weight: 900">Txinparta <span style="font-weight: 700; color: rgb(95, 102, 108)">· chispa</span></span>
+            <span style="font-size: 14px; font-weight: 800; color: rgb(16, 126, 133)">No se comunica verbalmente, conversa con Ahootsa tocando pictogramas grandes</span>
+            <span style="font-size: 15px; line-height: 1.45">Una chispa es pequeña, pero tiene mucha energía y puede encender algo grande. Les basta un toque en la pantalla para decir algo: elegir, pedir, contar cómo están.</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 18px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; background: #F6F7F8">
+          <div aria-hidden="true" style="width: 64px; height: 64px; flex-shrink: 0; border-radius: 50%; background: #E3F3E4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24"><path d="M11.3 21.5V12h1.4v9.5z" fill="#43A047"></path><path d="M12.4 12.6c0-4 3-6.6 7.1-6.6 0 4-3 6.6-7.1 6.6z" fill="#4CAF50"></path><path d="M11.6 14.6c0-3.1-2.5-5.2-5.6-5.2 0 3.1 2.5 5.2 5.6 5.2z" fill="#81C784"></path></svg></div>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 19px; font-weight: 900">Kimua <span style="font-weight: 700; color: rgb(95, 102, 108)">· brote</span></span>
+            <span style="font-size: 14px; font-weight: 800; color: rgb(16, 126, 133)">Habla, pero Ahootsa necesita ayuda para entenderle y se apoya en imágenes</span>
+            <span style="font-size: 15px; line-height: 1.45">Un brote ya ha salido a la luz, pero todavía es tierno y necesita cuidado para crecer. Ahootsa se apoya en sus palabras habituales y en imágenes, y le deja espacio para que su voz siga creciendo.</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 18px; align-items: flex-start; padding: 14px 16px; border-radius: 16px; background: #F6F7F8">
+          <div aria-hidden="true" style="width: 64px; height: 64px; flex-shrink: 0; border-radius: 50%; background: #8EA7D6; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 24 24"><path d="M15.5 3.5a8.5 8.5 0 1 0 5 15.2A9 9 0 0 1 15.5 3.5z" fill="#F5B800"></path></svg></div>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 19px; font-weight: 900">Ilargia <span style="font-weight: 700; color: rgb(95, 102, 108)">· luna</span></span>
+            <span style="font-size: 14px; font-weight: 800; color: rgb(16, 126, 133)">Habla y Ahootsa le entiende con relativa fluidez</span>
+            <span style="font-size: 15px; line-height: 1.45">La luna no es siempre igual: crece, mengua y vuelve a crecer. La comunicación también tiene sus ciclos. Ilargia no es una meta final, sino un momento que puede cambiar.</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; justify-content: flex-end">
+        <button type="button" onClick="{{noop}}" style="height: 52px; padding: 0 28px; border: 0; border-radius: 14px; background: #107E85; color: #FFFFFF; font-family: inherit; font-weight: 800; font-size: 17px; cursor: pointer">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1500,"height":1160}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { noop: () => {} };
+  }
+}
+</script>
+</body>
+</html>
