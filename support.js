@@ -15,13 +15,15 @@
     '.ah-btn[aria-disabled=true]{opacity:.3;pointer-events:none}',
     '.ah-i{background:#107E85;color:#FFFFFF;font-family:Georgia,serif;font-style:italic}',
     '#ah-stage{position:absolute;left:0;right:0;top:64px;bottom:0;display:flex;align-items:center;justify-content:center;overflow:hidden}',
-    '#ah-pop{position:fixed;inset:0;z-index:9999;background:rgba(31,35,40,.45);display:none;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}',
+    '#ah-stage.tab{position:fixed;top:0;z-index:10000;pointer-events:none}#ah-stage.tab>div{pointer-events:auto}',
+    '#ah-pop{position:fixed;inset:0;z-index:10002;background:rgba(31,35,40,.45);display:none;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}',
     '#ah-pop.on{display:flex}',
     '#ah-card{background:#FFFFFF;border-radius:18px;max-width:640px;width:100%;max-height:100%;overflow:auto;padding:26px 28px 24px;box-sizing:border-box;font-family:Nunito,system-ui,sans-serif;color:#24292E;box-shadow:0 20px 50px rgba(0,0,0,.3);position:relative}',
     '#ah-card h2{margin:0 40px 16px 0;font-size:22px;font-weight:900}#ah-card h2 b{color:#E7097B;margin-right:6px}',
     '#ah-card .ah-x{position:absolute;right:16px;top:16px}',
     '.ah-note{border-radius:12px;padding:14px 18px;margin-top:12px;font-size:16px;line-height:23px}',
     '.ah-note h3{margin:0 0 6px;font-size:16px;font-weight:900}.ah-note ul{margin:4px 0 0;padding-left:20px}.ah-note p{margin:4px 0}',
+    'body.ah-full #ah-bar{background:transparent;box-shadow:none;pointer-events:none;z-index:10001}body.ah-full #ah-bar>*{pointer-events:auto}body.ah-full #ah-bar .ah-title{visibility:hidden}body.ah-full #ah-stage{top:0}body.ah-full #ah-bar a.ah-home,body.ah-full .ah-btn{box-shadow:0 2px 8px rgba(0,0,0,.18)}body.ah-full #ah-bar a.ah-home{background:#FFFFFF;padding:6px 12px;border-radius:20px}',
     '.ah-pink{background:#FDE4F0}.ah-teal{background:#DDF0F0}.ah-orange{background:#FFE8CF}.ah-yellow{background:#FFF6C2}'
   ].join('\n');
   document.head.appendChild(st);
@@ -140,16 +142,22 @@
     if (sc) { var s2 = document.createElement('script'); s2.textContent = sc.textContent + '\n;window.__DCComp = Component;'; document.head.appendChild(s2); if (window.__DCComp) Comp = window.__DCComp; }
     var comp = new Comp(props);
     var W = (prev && prev.width) || 1500, H = (prev && prev.height) || 1160;
-    var stage = document.createElement('div'); stage.id = 'ah-stage';
-    var box = document.createElement('div');
+    var FULL = ['Sesion.dc.html'].indexOf(decodeURIComponent(location.pathname.split('/').pop() || '')) >= 0;
+    if (FULL) document.body.classList.add('ah-full');
+    var tab = FULL && (W === 1500 && H === 1160);   // tablet Adituak: se recorta al marco del iPad y se superpone a la barra
+    var CW = tab ? 1434 : W, CH = tab ? 1092 : H, OX = tab ? 33 : 0, OY = tab ? 34 : 0;
+    var stage = document.createElement('div'); stage.id = 'ah-stage'; if (tab) stage.className = 'tab';
+    var box = document.createElement('div'); box.style.overflow = 'hidden'; box.style.position = 'relative';
+    if (tab) box.style.borderRadius = '0';
     var host = document.createElement('div');
-    host.style.cssText = 'width:' + W + 'px;height:' + H + 'px;background:#FFFFFF;transform-origin:0 0;overflow:hidden;box-shadow:0 8px 30px rgba(31,35,40,.18)';
+    host.style.cssText = 'width:' + W + 'px;height:' + H + 'px;background:' + (tab ? 'transparent' : '#FFFFFF') + ';transform-origin:0 0;overflow:hidden;position:absolute;left:0;top:0' + (tab ? '' : ';box-shadow:0 8px 30px rgba(31,35,40,.18)');
     box.appendChild(host); stage.appendChild(box);
     x.replaceWith(stage);
     function fit() {
-      var s = Math.min((window.innerWidth - 32) / W, (window.innerHeight - 64 - 24) / H, 1.5);
-      host.style.transform = 'scale(' + s + ')';
-      box.style.width = (W * s) + 'px'; box.style.height = (H * s) + 'px';
+      var aw = window.innerWidth - (tab ? 8 : 32), ah = window.innerHeight - (tab ? 8 : 88);
+      var s = Math.min(aw / CW, ah / CH, 1.5);
+      host.style.transform = 'translate(' + (-OX * s) + 'px,' + (-OY * s) + 'px) scale(' + s + ')';
+      box.style.width = (CW * s) + 'px'; box.style.height = (CH * s) + 'px';
     }
     window.addEventListener('resize', fit); fit();
     var render = function () {
@@ -157,6 +165,7 @@
       var frag = document.createDocumentFragment();
       tpl.childNodes.forEach(function (c) { build(c, vals, frag); });
       host.replaceChildren(frag);
+      if (tab && host.firstElementChild) host.firstElementChild.style.background = 'transparent';
     };
     comp._r = render;
     render();
