@@ -104,7 +104,6 @@
     h += '<div class="ah-title"><b>' + esc(me.code) + '</b>' + esc(me.title) + '</div>';
     h += '<a class="ah-btn" href="' + (prev ? prev.file : '#') + '" aria-disabled="' + !prev + '" title="Anterior (←)">‹</a>';
     h += '<a class="ah-btn" href="' + (next ? next.file : '#') + '" aria-disabled="' + !next + '" title="Siguiente (→)">›</a>';
-    h += '<button class="ah-btn ah-i" type="button" title="Notas de esta pantalla (i)" aria-label="Notas de esta pantalla">i</button>';
     bar.innerHTML = h;
     document.body.appendChild(bar);
     var pop = document.createElement('div'); pop.id = 'ah-pop';
@@ -112,12 +111,10 @@
       (me.notes.length ? me.notes.map(noteHtml).join('') : '<p>Sin notas para esta pantalla.</p>') + '</div>';
     document.body.appendChild(pop);
     function toggle(on) { pop.classList.toggle('on', on); }
-    bar.querySelector('.ah-i').addEventListener('click', function () { toggle(true); });
     pop.addEventListener('click', function (e) { if (e.target === pop || e.target.closest('.ah-x')) toggle(false); });
     document.addEventListener('keydown', function (e) {
       if (/input|textarea|select/i.test((e.target.tagName || ''))) return;
       if (e.key === 'Escape') toggle(false);
-      else if (e.key === 'i' || e.key === 'I') toggle(!pop.classList.contains('on'));
       else if (e.key === 'ArrowLeft' && prev) location.href = prev.file;
       else if (e.key === 'ArrowRight' && next) location.href = next.file;
     });
